@@ -5,7 +5,7 @@
 * CJ
 * Manny
 ### Meeting Duration
-* 1 hour
+* 30 Minutes
 ### Topics Discussed
 * Work on SRS Document
 * How to keep track of tasks
@@ -17,3 +17,34 @@
 * Used Outlook's Calendar to help setup meetings outside of lab
 * Used Microsoft SharePoint to store non-code related files
 
+# Meeting 2 - 09/09/2023
+### Attendance
+* Brian Nguyen
+* Caleb
+* CJ
+* Manny
+### Meeting Duration
+* 1 hour
+### Topics Discussed
+* Determine what else needs to be to finish SRS document
+* Determine what work needs to be down on GitHub
+### Outcomes
+* Finished SRS
+* Assigned issues to team members
+* Created a pull request and had it reviewed by at least 2 reviewers
+
+# Meeting 3 ‐ 09/20/2023
+### Attendance
+* Brian Nguyen
+* Caleb
+* Manny
+### Meeting Duration
+* 30 minutes
+### Topics Discussed
+* Check status of work done on UML diagrams
+* How to handle other tasks for Sprint 2
+* Establish deadline to complete UML diagrams
+### Outcomes
+* About 30% done on all UML diagrams
+* Architectural and component-level design will be a team effort
+* Set a deadline of 09/27/2023 to complete all UML diagrams
