@@ -4,6 +4,8 @@
 * Caleb
 * CJ
 * Manny
+### Meeting Duration
+* 1 hour
 ### Topics Discussed
 * Work on SRS Document
 * How to keep track of tasks
@@ -14,3 +16,4 @@
 * Used Microsoft Planner to keep track of tasks
 * Used Outlook's Calendar to help setup meetings outside of lab
 * Used Microsoft SharePoint to store non-code related files
+
