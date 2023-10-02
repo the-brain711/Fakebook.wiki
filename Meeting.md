@@ -59,6 +59,9 @@
 * 1 hour
 ### Topics Discussed
 * Check status of work done on UML diagrams
-* Work on Architectural & Component-level design diagrams
+* Discuss plan for completing Architectural & Component-level design diagrams
 ### Outcomes
 * 75% done with UML diagrams, just need to wrap up Architectural & Component-level design diagrams
+* Research on what type of Architectural diagram to use
+* Research on what type of Component-level design diagrams to use
+* Discuss milestones at the next meeting for Sprint 3 
