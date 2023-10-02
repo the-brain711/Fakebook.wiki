@@ -48,3 +48,17 @@
 * About 30% done on all UML diagrams
 * Architectural and component-level design will be a team effort
 * Set a deadline of 09/27/2023 to complete all UML diagrams
+
+# Meeting 4 ‐ 10/01/2023
+### Attendance
+* Brian Nguyen
+* Caleb
+* CJ
+* Manny
+### Meeting Duration
+* 1 hour
+### Topics Discussed
+* Check status of work done on UML diagrams
+* Work on Architectural & Component-level design diagrams
+### Outcomes
+* 75% done with UML diagrams, just need to wrap up Architectural & Component-level design diagrams
