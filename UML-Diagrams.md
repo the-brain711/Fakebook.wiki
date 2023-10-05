@@ -15,17 +15,17 @@ Owner: Brian Nguyen
 ### Sequence Diagram
 Owner: CJ
 * Sequence Diagram 1
-![Sequence Diagram 1](https://github.com/the-brain711/Fakebook/assets/44927554/952fc94f-9c79-4cab-a492-a4711c185ab3)
+![Sequence 1](https://github.com/the-brain711/Fakebook/assets/109773292/10c2e76d-3df0-4399-9b77-cbde614c3efe)
 * Sequence Diagram 2
-![Sequence Diagram 2](https://github.com/the-brain711/Fakebook/assets/44927554/b648fa30-4d30-4f83-8cd5-d7b9578ff2c1)
+![Sequence 2](https://github.com/the-brain711/Fakebook/assets/109773292/38ef0078-4869-4bc0-9d29-8ac6738cf7ac)
 * Sequence Diagram 3
-![Sequence Diagram 3](https://github.com/the-brain711/Fakebook/assets/44927554/cd02979a-28c9-43f1-b083-1ba395458483)
+![Sequence 3](https://github.com/the-brain711/Fakebook/assets/109773292/0140b6f0-60c3-4fdc-91ae-ef37ff697ac6)
 * Sequence Diagram 4
-![Sequence Diagram 4](https://github.com/the-brain711/Fakebook/assets/44927554/3a372983-0d33-4068-b767-872ca35cf0de)
+![Sequence 4](https://github.com/the-brain711/Fakebook/assets/109773292/dc0e227e-c2da-4e89-9896-cce45647a020)
 * Sequence Diagram 5
-![Sequence Diagram 5](https://github.com/the-brain711/Fakebook/assets/44927554/ddeaec86-a113-4c29-95fd-226d032adab3)
+![Sequence 5](https://github.com/the-brain711/Fakebook/assets/109773292/c7c47685-d411-45e7-bd99-a6bd5c00a770)
 * Sequence Diagram 6
-![Sequence Diagram 6](https://github.com/the-brain711/Fakebook/assets/44927554/9029be9b-fa5e-4edd-84ee-5680acd816f8)
+![Sequence 6](https://github.com/the-brain711/Fakebook/assets/109773292/c2ed8e33-5190-454c-8ead-73f22a64fb63)
 
 ### State Diagram
 Owner: Caleb
