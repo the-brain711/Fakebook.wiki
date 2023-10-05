@@ -1,4 +1,4 @@
 # Structure Diagrams
-* Class Diagram
+### Class Diagrams
 
 # Behavioral Diagrams
