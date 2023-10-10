@@ -12,6 +12,21 @@ Owner: Brian Nguyen
 ![Fakebook Component Diagram](https://github.com/the-brain711/Fakebook/assets/44927554/4ab9cc4f-255e-4a28-ad34-0f376833954a)
 
 # Behavioral Diagrams
+### Activity Diagram
+Owner: Connor
+* Activity Diagram 1
+![Activity_Diagram](https://github.com/the-brain711/Fakebook/assets/44927554/e3c8f4ce-6098-495c-89cf-c977022586c0)
+* Activity Diagram 2
+![Activity Diagram 2](https://github.com/the-brain711/Fakebook/assets/44927554/76c7d9d9-dd84-4814-9487-d6ea2d3b2e68)
+* Activity Diagram 3
+![Activity Diagram 3](https://github.com/the-brain711/Fakebook/assets/44927554/c4b68f22-b876-44a4-887b-19d0e045afe6)
+* Activity Diagram 4
+![Activity Diagram 4](https://github.com/the-brain711/Fakebook/assets/44927554/1186a3ee-ccce-4f1c-8fd5-e933b206436e)
+* Activity Diagram 5
+![Activity Diagram 5](https://github.com/the-brain711/Fakebook/assets/44927554/d5fa078d-5936-49de-8e43-ba2d26325d7d)
+Activity Diagram 6
+![Activity Diagram 6](https://github.com/the-brain711/Fakebook/assets/44927554/00b34511-dd8d-4e5a-8826-2604db8b676b)
+
 ### Sequence Diagram
 Owner: CJ
 * Sequence Diagram 1
