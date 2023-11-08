@@ -64,4 +64,38 @@
 * 75% done with UML diagrams, just need to wrap up Architectural & Component-level design diagrams
 * Research on what type of Architectural diagram to use
 * Research on what type of Component-level design diagrams to use
-* Discuss milestones at the next meeting for Sprint 3 
+* Discuss milestones at the next meeting for Sprint 3
+
+# Meeting 5 ‐ 10/16/2023
+### Attendance
+* Brian Nguyen
+* Caleb
+* CJ
+* Manny
+### Meeting Duration
+* 1 hour
+### Topics Discussed
+* Decide who's doing front-end or back-end
+* Discuss who's doing what features.
+* Discuss hosting on AWS
+### Outcomes
+* Brian will try to setup hosting on AWS Elastic Beanstalk
+* Setup AWS RDS MySQL
+* Brian and Caleb will work on back-end
+* Manny, CJ, and Connor will work on front-end
+
+# Meeting 6 ‐ 11/01/2023
+### Attendance
+* Brian Nguyen
+* Caleb
+* CJ
+* Manny
+### Meeting Duration
+* 1 hour
+### Topics Discussed
+* Discuss what features are completed
+* Discuss what other features need to be completed
+### Outcomes
+* Login, Signup, and Logout feature completed
+* Basic posting feature done. Still need to do likes and comments
+* Need to complete friend requests and friends page
