@@ -105,7 +105,7 @@
 ### Attendance
 * Brian Nguyen
 * Caleb
-* C
+* CJ
 ### Meeting Duration
 * 1 hour
 ### Topics Discussed
