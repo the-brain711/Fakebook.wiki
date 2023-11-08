@@ -84,12 +84,45 @@
 * Brian and Caleb will work on back-end
 * Manny, CJ, and Connor will work on front-end
 
-# Meeting 6 ‐ 11/01/2023
+# Meeting 6 ‐ 10/28/2023
 ### Attendance
 * Brian Nguyen
 * Caleb
 * CJ
 * Manny
+* Connor
+### Meeting Duration
+* 1 hour
+### Topics Discussed
+* Discuss progress on features.
+* Discuss hosting on AWS
+### Outcomes
+* Brian will try to setup hosting on AWS Elastic Beanstalk
+* Continue setup of AWS RDS MySQL
+* Members continue working on features that are assigned
+
+# Meeting 7 ‐ 10/30/2023
+### Attendance
+* Brian Nguyen
+* Caleb
+* C
+### Meeting Duration
+* 1 hour
+### Topics Discussed
+* Discuss progress on features.
+* Last minute discussions for what features to have implemented for Wednesday lab
+* How to run demo
+### Outcomes
+* Work on integration of front-end and back-end
+* Members continue working on features.
+
+# Meeting 8 ‐ 11/01/2023
+### Attendance
+* Brian Nguyen
+* Caleb
+* CJ
+* Manny
+* Connor
 ### Meeting Duration
 * 1 hour
 ### Topics Discussed
